@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tienda de libros </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <!--copiar en la termianl ||json-server --watch db.json --port 3000 ||-->
+  <h1> Libreria </h1>
+
+  <!-- FORMULARIO -->
+  <section class="formulario">
+    <h2 id="titulo-form">Agregar Libro </h2>
+    <input type="hidden" id="Libro-id">
+    <input type="text" id="nombre" placeholder="Nombre *">
+    <input type="number" id="genero" placeholder="Genero">
+    <input type="text" id="Edicion" placeholder="Edicion">
+    <div class="botones-form">
+      <button onclick="guardarLibro()"> Guardar</button>
+      <button onclick="limpiarFormulario()" class="btn-cancelar">X Cancelar</button>
+    </div>
+    <p id="mensaje"></p>
+  </section>
+
+  <!-- LISTA -->
+  <section>
+    <h2>Lista de libros</h2>
+    <div id="lista-libros"></div>
+  </section>
+
+  <script src="libre.js"></script>
+</body>
+</html>

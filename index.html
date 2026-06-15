@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Alumnos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <!--copiar en la termianl ||json-server --watch db.json --port 3000 ||-->
+  <h1> Gestión de Alumnos</h1>
+
+  <!-- FORMULARIO -->
+  <section class="formulario">
+    <h2 id="titulo-form">Agregar Alumno</h2>
+    <input type="hidden" id="alumno-id">
+    <input type="text" id="nombre" placeholder="Nombre *">
+    <input type="text" id="apellido" placeholder="Apellido *">
+    <input type="number" id="edad" placeholder="Edad">
+    <input type="email" id="email" placeholder="Email *">
+    <input type="text" id="comision" placeholder="Comisión">
+    <label>
+      <input type="checkbox" id="activo" checked> Activo
+    </label>
+    <div class="botones-form">
+      <button onclick="guardarAlumno()"> Guardar</button>
+      <button onclick="limpiarFormulario()" class="btn-cancelar">X Cancelar</button>
+    </div>
+    <p id="mensaje"></p>
+  </section>
+
+  <!-- LISTA -->
+  <section>
+    <h2>Lista de Alumnos</h2>
+    <div id="lista-alumnos"></div>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>

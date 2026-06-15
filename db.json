@@ -1,0 +1,50 @@
+{
+  "alumnos": [
+    {
+      "id": "1",
+      "nombre": "Ana",
+      "apellido": "Gomez",
+      "edad": 20,
+      "email": "ana@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "nombre": "Carlos",
+      "apellido": "Lopez",
+      "edad": 22,
+      "email": "carlos@gmail.com",
+      "comision": "B",
+      "activo": true,
+      "id": "2"
+    },
+    {
+      "nombre": "lorenzo david",
+      "apellido": "gaiser",
+      "edad": 23,
+      "email": "lorenzogaiser8@gmail.com",
+      "comision": "C",
+      "activo": true,
+      "id": "W3FcvsfWkxo"
+    },
+    {
+      "nombre": "lorenzo david",
+      "apellido": "gaiser",
+      "edad": 22,
+      "email": "lorenzogaiser8@gmail.com",
+      "comision": "F",
+      "activo": false,
+      "id": "1U1PR-3U7Y4"
+    },
+    {
+      "nombre": "lorenzo david",
+      "apellido": "gaiser",
+      "edad": 90,
+      "email": "lorenzogaiser8@gmail.com",
+      "comision": "C",
+      "activo": true,
+      "id": "zj9RVw077ow"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
